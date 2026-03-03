@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block title %}Welcome - Smell ML{% endblock %}
+
+{% block content %}
+<section class="grid gap-6 lg:grid-cols-3">
+  <div class="glass rounded-3xl p-7 shadow-soft lg:col-span-2">
+    <p class="chip inline-flex rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider">Machine Learning for Code Quality</p>
+    <h1 class="mt-4 text-4xl font-extrabold leading-tight text-white sm:text-5xl">
+      Detect Hidden Code Smells Before They Hurt Maintainability
+    </h1>
+    <p class="mt-4 max-w-3xl text-sm leading-relaxed text-slate-200 sm:text-base">
+      Smell-ML evaluates source code quality signals and identifies both commonly studied and under-explored smells.
+      The platform supports non-technical users with guided code input, while advanced users can run direct feature-based inference.
+    </p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href="{{ url_for('login') }}" class="btn-primary rounded-xl px-5 py-3 text-sm">Start Detection</a>
+      <a href="{{ url_for('register') }}" class="rounded-xl border border-slate-500 px-5 py-3 text-sm font-semibold text-slate-200 hover:border-neon hover:text-neon">Create Account</a>
+    </div>
+  </div>
+
+  <div class="glass rounded-3xl p-6 shadow-soft">
+    <h2 class="text-lg font-bold text-white">Rare-Focus Smells</h2>
+    <p class="mt-2 text-sm text-slate-300">Highlighting smells from your research abstract.</p>
+    <ul class="mt-4 space-y-2 text-sm">
+      <li class="rounded-lg bg-slate-900/60 px-3 py-2">Middle Man</li>
+      <li class="rounded-lg bg-slate-900/60 px-3 py-2">Class Data Should be Private</li>
+      <li class="rounded-lg bg-slate-900/60 px-3 py-2">Inappropriate Intimacy</li>
+      <li class="rounded-lg bg-slate-900/60 px-3 py-2">Refused Bequest</li>
+      <li class="rounded-lg bg-slate-900/60 px-3 py-2">Speculative Generality</li>
+    </ul>
+  </div>
+</section>
+
+<section class="mt-6 grid gap-4 md:grid-cols-3">
+  <article class="glass rounded-2xl p-5">
+    <p class="text-xs uppercase tracking-widest text-slate-400">Data Preparation</p>
+    <h3 class="mt-2 text-lg font-bold text-white">Balancing + Feature Extension</h3>
+    <p class="mt-2 text-sm text-slate-300">Supports improved classification quality through better preparation choices.</p>
+  </article>
+  <article class="glass rounded-2xl p-5">
+    <p class="text-xs uppercase tracking-widest text-slate-400">Classification</p>
+    <h3 class="mt-2 text-lg font-bold text-white">Traditional + Ensemble + Multi-level</h3>
+    <p class="mt-2 text-sm text-slate-300">Compare multiple classifier families and track quality trends through analytics.</p>
+  </article>
+  <article class="glass rounded-2xl p-5">
+    <p class="text-xs uppercase tracking-widest text-slate-400">Audience</p>
+    <h3 class="mt-2 text-lg font-bold text-white">Non-Technical to Expert</h3>
+    <p class="mt-2 text-sm text-slate-300">Code-paste based simple mode and numerical advanced mode in one workflow.</p>
+  </article>
+</section>
+{% endblock %}

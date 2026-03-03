@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block title %}Prediction History - Smell ML{% endblock %}
+
+{% block content %}
+<section class="space-y-5">
+  <div class="glass rounded-3xl p-6 shadow-soft">
+    <p class="text-xs uppercase tracking-widest text-slate-400">History</p>
+    <h1 class="mt-2 text-2xl font-extrabold text-white">Prediction Sessions for {{ username }}</h1>
+    <p class="mt-2 text-sm text-slate-300">Review previous predictions, modes, confidence, and explanation summaries.</p>
+  </div>
+
+  {% if history %}
+  <div class="glass overflow-x-auto rounded-3xl p-4 shadow-soft">
+    <table class="min-w-full text-sm">
+      <thead>
+        <tr class="border-b border-slate-700 text-left uppercase tracking-wider text-slate-300">
+          <th class="px-3 py-3">#</th>
+          <th class="px-3 py-3">Mode</th>
+          <th class="px-3 py-3">Prediction</th>
+          <th class="px-3 py-3">Confidence</th>
+          <th class="px-3 py-3">Explanation</th>
+          <th class="px-3 py-3">Input Snapshot</th>
+          <th class="px-3 py-3">Date</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-800 text-slate-200">
+        {% for record in history %}
+        <tr class="hover:bg-slate-900/50">
+          <td class="px-3 py-3">{{ loop.index }}</td>
+          <td class="px-3 py-3">
+            <span class="rounded-lg bg-slate-900/80 px-2 py-1 text-xs font-semibold">{{ record.prediction_mode | default('advanced') }}</span>
+          </td>
+          <td class="px-3 py-3">
+            <p class="font-semibold text-white">{{ record.prediction_name }}</p>
+            <p class="text-xs text-slate-400">Label {{ record.prediction_label }}</p>
+          </td>
+          <td class="px-3 py-3">
+            {% if record.confidence is not none %}
+              {{ '%.2f'|format(record.confidence * 100) }}%
+            {% else %}
+              -
+            {% endif %}
+          </td>
+          <td class="px-3 py-3 max-w-xs">{{ record.explanation_summary or '-' }}</td>
+          <td class="px-3 py-3 max-w-sm">
+            <pre class="mono max-h-36 overflow-auto whitespace-pre-wrap rounded-lg border border-slate-700 bg-slate-950/70 p-2 text-xs">{{ record.input_data | tojson(indent=2) }}</pre>
+          </td>
+          <td class="px-3 py-3 text-slate-400">{{ record.created_at }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="glass rounded-3xl p-8 text-center shadow-soft">
+    <p class="text-slate-300">No prediction history yet. Run a detection from the Predict page.</p>
+    <a href="{{ url_for('predict') }}" class="btn-primary mt-4 inline-block rounded-xl px-4 py-2 text-sm">Go to Predict</a>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

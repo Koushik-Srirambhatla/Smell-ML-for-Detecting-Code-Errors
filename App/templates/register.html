@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}Register - Smell ML{% endblock %}
+
+{% block content %}
+<section class="mx-auto max-w-lg">
+  <div class="glass rounded-3xl p-7 shadow-soft">
+    <h1 class="text-2xl font-extrabold text-white">Create Your Account</h1>
+    <p class="mt-1 text-sm text-slate-300">Set up access for code smell detection and reporting.</p>
+    <form method="POST" action="{{ url_for('register') }}" class="mt-6 space-y-4">
+      <div>
+        <label class="mb-1 block text-sm font-semibold text-slate-200">Username</label>
+        <input type="text" name="username" required class="field">
+      </div>
+      <div>
+        <label class="mb-1 block text-sm font-semibold text-slate-200">Email</label>
+        <input type="email" name="email" required class="field">
+      </div>
+      <div>
+        <label class="mb-1 block text-sm font-semibold text-slate-200">Phone Number</label>
+        <input type="text" name="phone_number" required class="field">
+      </div>
+      <div>
+        <label class="mb-1 block text-sm font-semibold text-slate-200">Password</label>
+        <input type="password" name="password" required class="field">
+      </div>
+      <div>
+        <label class="mb-1 block text-sm font-semibold text-slate-200">Confirm Password</label>
+        <input type="password" name="confirm_password" required class="field">
+      </div>
+      <button type="submit" class="btn-primary w-full rounded-xl px-4 py-3 text-sm">Register</button>
+    </form>
+    <p class="mt-4 text-sm text-slate-300">
+      Already registered?
+      <a href="{{ url_for('login') }}" class="font-semibold text-neon hover:text-sky">Login here</a>
+    </p>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,191 @@
+{% extends "base.html" %}
+
+{% block title %}Predict - Smell ML{% endblock %}
+
+{% block content %}
+<section class="space-y-6">
+  <div class="glass rounded-3xl p-6 shadow-soft">
+    <p class="text-xs uppercase tracking-widest text-slate-400">Prediction Console</p>
+    <h1 class="mt-2 text-3xl font-extrabold text-white">Detect Code Smells</h1>
+    <p class="mt-2 text-sm text-slate-300">Use Simple mode for non-technical testing with source code paste, or Advanced mode for direct numeric feature input.</p>
+    <div class="mt-4 flex flex-wrap gap-2">
+      {% for smell in rare_smells %}
+      <span class="chip rounded-full px-3 py-1 text-xs font-semibold">{{ smell }}</span>
+      {% endfor %}
+    </div>
+  </div>
+
+  <form method="POST" action="/predict" class="space-y-5">
+    <div class="glass rounded-3xl p-5 shadow-soft">
+      <label class="block text-sm font-semibold text-slate-100">Input Mode</label>
+      <div class="mt-3 grid gap-3 md:grid-cols-2">
+        <label class="cursor-pointer">
+          <input type="radio" name="input_mode" value="simple" class="peer hidden" {% if prediction_mode != 'advanced' %}checked{% endif %}>
+          <div class="rounded-2xl border border-slate-600/60 bg-slate-900/60 p-4 transition peer-checked:border-neon peer-checked:bg-cyan-400/10">
+            <p class="font-bold text-white">Simple Mode</p>
+            <p class="mt-1 text-xs text-slate-300">Paste code or fill easy project selections.</p>
+          </div>
+        </label>
+        <label class="cursor-pointer">
+          <input type="radio" name="input_mode" value="advanced" class="peer hidden" {% if prediction_mode == 'advanced' %}checked{% endif %}>
+          <div class="rounded-2xl border border-slate-600/60 bg-slate-900/60 p-4 transition peer-checked:border-neon peer-checked:bg-cyan-400/10">
+            <p class="font-bold text-white">Advanced Mode</p>
+            <p class="mt-1 text-xs text-slate-300">Directly test model feature vectors.</p>
+          </div>
+        </label>
+      </div>
+    </div>
+
+    <div id="simple-fields" class="space-y-5">
+      <div class="glass rounded-3xl p-5 shadow-soft">
+        <label class="block text-sm font-semibold text-slate-100">Paste Source Code (Recommended)</label>
+        <div class="mt-3 grid gap-3 md:grid-cols-4">
+          <div>
+            <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Language</label>
+            <select name="code_language" class="field">
+              <option value="java">Java</option>
+              <option value="python">Python</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="md:col-span-3">
+            <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Code</label>
+            <textarea name="code_text" rows="10" placeholder="Paste class or module code..." class="field mono"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass rounded-3xl p-5 shadow-soft">
+        <label class="block text-sm font-semibold text-slate-100">Quick Project Profile (if no code)</label>
+        <div class="mt-3 grid gap-4 md:grid-cols-2">
+          <div>
+            <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Project Size</label>
+            <select name="project_size" class="field">
+              <option value="small">Small</option>
+              <option value="medium" selected>Medium</option>
+              <option value="large">Large</option>
+            </select>
+          </div>
+          <div>
+            <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Change Frequency</label>
+            <select name="change_frequency" class="field">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+          <div>
+            <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Inheritance Usage</label>
+            <select name="inheritance_usage" class="field">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+          <div>
+            <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Encapsulation Discipline</label>
+            <select name="encapsulation_discipline" class="field">
+              <option value="weak">Weak</option>
+              <option value="moderate" selected>Moderate</option>
+              <option value="strong">Strong</option>
+            </select>
+          </div>
+          <div class="md:col-span-2">
+            <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Team Coupling</label>
+            <select name="team_coupling" class="field">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="advanced-fields" class="glass hidden rounded-3xl p-5 shadow-soft">
+      <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-300">Advanced Model Features</h3>
+      <div class="mt-3 grid gap-4 md:grid-cols-2">
+        <div>
+          <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Min</label>
+          <input type="number" step="any" name="Min" class="field advanced-input">
+        </div>
+        <div>
+          <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Median</label>
+          <input type="number" step="any" name="Median" class="field advanced-input">
+        </div>
+        <div>
+          <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Mean</label>
+          <input type="number" step="any" name="Mean" class="field advanced-input">
+        </div>
+        <div>
+          <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">SD</label>
+          <input type="number" step="any" name="SD" class="field advanced-input">
+        </div>
+        <div>
+          <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Max</label>
+          <input type="number" step="any" name="Max" class="field advanced-input">
+        </div>
+        <div>
+          <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Algorithm Label</label>
+          <input type="number" name="Machine Learning Algorithm_labeled" class="field advanced-input">
+        </div>
+        <div class="md:col-span-2">
+          <label class="mb-1 block text-xs uppercase tracking-wider text-slate-400">Evaluation Metric Label</label>
+          <input type="number" name="Evaluation Metric_labeled" class="field advanced-input">
+        </div>
+      </div>
+    </div>
+
+    <button type="submit" class="btn-primary w-full rounded-xl px-4 py-3 text-sm">
+      Run Smell Detection
+    </button>
+  </form>
+
+  {% if result %}
+  <section class="glass rounded-3xl p-6 shadow-soft">
+    <p class="text-xs uppercase tracking-widest text-slate-400">Result</p>
+    <h2 class="mt-2 text-2xl font-extrabold text-white">{{ result }}</h2>
+    {% if confidence is not none %}
+      <p class="mt-1 text-sm text-slate-300">Confidence: <span class="font-semibold text-neon">{{ '%.2f'|format(confidence * 100) }}%</span></p>
+    {% endif %}
+    {% if explanation_summary %}
+      <p class="mt-3 text-sm leading-relaxed text-slate-200">{{ explanation_summary }}</p>
+    {% endif %}
+
+    {% if top_predictions %}
+    <div class="mt-4 grid gap-3 md:grid-cols-3">
+      {% for item in top_predictions %}
+      <article class="rounded-xl border border-slate-600/60 bg-slate-900/60 p-4">
+        <p class="text-xs uppercase tracking-wider {% if item.is_rare_focus %}text-neon{% else %}text-slate-400{% endif %}">
+          {% if item.is_rare_focus %}Rare-focus smell{% else %}Candidate{% endif %}
+        </p>
+        <p class="mt-1 font-semibold text-white">{{ item.name }}</p>
+        <p class="mt-1 text-xs text-slate-300">Score: {{ '%.2f'|format(item.score * 100) }}%</p>
+      </article>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </section>
+  {% endif %}
+</section>
+
+<script>
+  const modeInputs = document.querySelectorAll("input[name='input_mode']");
+  const simpleFields = document.getElementById("simple-fields");
+  const advancedFields = document.getElementById("advanced-fields");
+  const advancedInputs = document.querySelectorAll(".advanced-input");
+
+  function toggleMode() {
+    const selected = document.querySelector("input[name='input_mode']:checked");
+    const isAdvanced = selected && selected.value === "advanced";
+    simpleFields.classList.toggle("hidden", isAdvanced);
+    advancedFields.classList.toggle("hidden", !isAdvanced);
+    advancedInputs.forEach((input) => {
+      input.required = isAdvanced;
+    });
+  }
+
+  modeInputs.forEach((radio) => radio.addEventListener("change", toggleMode));
+  toggleMode();
+</script>
+{% endblock %}

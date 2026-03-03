@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+
+{% block title %}Analytics - Smell ML{% endblock %}
+
+{% block content %}
+<section class="space-y-5">
+  <div class="glass rounded-3xl p-6 shadow-soft">
+    <p class="text-xs uppercase tracking-widest text-slate-400">Analytics</p>
+    <h1 class="mt-2 text-2xl font-extrabold text-white">Smell Distribution for {{ username }}</h1>
+    <p class="mt-2 text-sm text-slate-300">Visual overview of predicted smells from your recorded sessions.</p>
+  </div>
+
+  {% if labels|length > 0 %}
+  <div class="grid gap-4 md:grid-cols-3">
+    <article class="glass rounded-2xl p-4 shadow-soft">
+      <h2 class="text-sm font-semibold uppercase tracking-wider text-slate-300">Pie</h2>
+      <canvas id="pieChart" class="mt-3 max-h-72"></canvas>
+    </article>
+    <article class="glass rounded-2xl p-4 shadow-soft">
+      <h2 class="text-sm font-semibold uppercase tracking-wider text-slate-300">Bar</h2>
+      <canvas id="barChart" class="mt-3 max-h-72"></canvas>
+    </article>
+    <article class="glass rounded-2xl p-4 shadow-soft">
+      <h2 class="text-sm font-semibold uppercase tracking-wider text-slate-300">Line</h2>
+      <canvas id="lineChart" class="mt-3 max-h-72"></canvas>
+    </article>
+  </div>
+  {% else %}
+  <div class="glass rounded-2xl p-8 text-center shadow-soft">
+    <p class="text-slate-300">No analytics available yet. Run predictions first.</p>
+    <a href="{{ url_for('predict') }}" class="btn-primary mt-4 inline-block rounded-xl px-4 py-2 text-sm">Run Prediction</a>
+  </div>
+  {% endif %}
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script>
+  const labels = {{ labels|safe }};
+  const counts = {{ counts|safe }};
+  if (labels.length > 0) {
+    const palette = [
+      '#5EEAD4', '#67E8F9', '#FDA4AF', '#F9A8D4', '#93C5FD',
+      '#A7F3D0', '#FDE68A', '#C4B5FD', '#7DD3FC', '#FDBA74'
+    ];
+    const commonOptions = {
+      responsive: true,
+      plugins: {
+        legend: {
+          labels: { color: '#cbd5e1' }
+        }
+      },
+      scales: {
+        x: {
+          ticks: { color: '#cbd5e1' },
+          grid: { color: 'rgba(148,163,184,0.15)' }
+        },
+        y: {
+          beginAtZero: true,
+          ticks: { color: '#cbd5e1', precision: 0 },
+          grid: { color: 'rgba(148,163,184,0.15)' }
+        }
+      }
+    };
+
+    new Chart(document.getElementById('pieChart'), {
+      type: 'pie',
+      data: {
+        labels,
+        datasets: [{ data: counts, backgroundColor: palette }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { color: '#cbd5e1' }
+          }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('barChart'), {
+      type: 'bar',
+      data: {
+        labels,
+        datasets: [{ label: 'Count', data: counts, backgroundColor: palette }]
+      },
+      options: commonOptions
+    });
+
+    new Chart(document.getElementById('lineChart'), {
+      type: 'line',
+      data: {
+        labels,
+        datasets: [{
+          label: 'Count',
+          data: counts,
+          borderColor: '#67E8F9',
+          backgroundColor: '#67E8F9',
+          tension: 0.3
+        }]
+      },
+      options: commonOptions
+    });
+  }
+</script>
+{% endblock %}

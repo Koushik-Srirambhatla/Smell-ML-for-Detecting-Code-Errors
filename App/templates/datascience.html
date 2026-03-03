@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Data Science - Smell ML{% endblock %}
+
+{% block content %}
+<section class="glass rounded-3xl p-8 shadow-soft">
+  <p class="text-xs uppercase tracking-widest text-slate-400">Data Science Workspace</p>
+  <h1 class="mt-2 text-3xl font-extrabold text-white">Code Smell ML Pipeline</h1>
+  <p class="mt-3 max-w-3xl text-sm text-slate-300">
+    Use this section to walk through preprocessing, baseline modeling, and proposed modeling workflows used in Smell-ML.
+  </p>
+
+  <div class="mt-8 grid gap-4 md:grid-cols-3">
+    <a href="{{ url_for('dataclean') }}" class="rounded-2xl border border-slate-500/70 bg-slate-900/50 p-5 transition hover:border-neon hover:bg-slate-900/70">
+      <h2 class="text-lg font-bold text-white">Preprocess</h2>
+      <p class="mt-2 text-sm text-slate-300">Inspect dataset cleaning and preparation flow.</p>
+    </a>
+
+    <a href="{{ url_for('exsisting') }}" class="rounded-2xl border border-slate-500/70 bg-slate-900/50 p-5 transition hover:border-neon hover:bg-slate-900/70">
+      <h2 class="text-lg font-bold text-white">Existing Model</h2>
+      <p class="mt-2 text-sm text-slate-300">Review baseline approach and results.</p>
+    </a>
+
+    <a href="{{ url_for('proposed') }}" class="rounded-2xl border border-slate-500/70 bg-slate-900/50 p-5 transition hover:border-neon hover:bg-slate-900/70">
+      <h2 class="text-lg font-bold text-white">Proposed Model</h2>
+      <p class="mt-2 text-sm text-slate-300">Compare proposed method and improvements.</p>
+    </a>
+  </div>
+</section>
+{% endblock %}

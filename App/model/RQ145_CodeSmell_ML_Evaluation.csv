@@ -1,0 +1,683 @@
+Article ID,Code Smell,Machine Learning Algorithm,Evaluation Metric,Min,Median,Mean,SD,Max,Publication Year
+[S01],God Class,Naive Bayes,Accuracy,0.951,0.96,0.958,0.964,0.964,2020
+[S01],God Class,Naive Bayes,Precision ,0,0.618,0.571,0.246,0.814,2020
+[S01],God Class,Naive Bayes,Recall ,0,0.445,0.398,0.325,0.756,2020
+[S01],God Class,Naive Bayes,F1 ,0,0.547,0.397,0.283,0.655,2020
+[S01],Long Method,Naive Bayes,Accuracy ,0.954,0.986,0.977,0.017,0.991,2020
+[S01],Long Method,Naive Bayes,Precision ,0,0.116,0.084,0.081,0.243,2020
+[S01],Long Method,Naive Bayes,Recall ,0,0.231,0.29,0.301,0.635,2020
+[S01],Long Method,Naive Bayes,F1 ,0,0.196,0.118,0.114,0.256,2020
+[S01],Feature Envy,Naive Bayes,Accuracy ,0.916,0.963,0.947,0.022,0.966,2020
+[S01],Feature Envy,Naive Bayes,Precision ,0,0.038,0.045,0.047,0.098,2020
+[S01],Feature Envy,Naive Bayes,Recall ,0,0.003,0.062,0.078,0.175,2020
+[S01],Feature Envy,Naive Bayes,F1 ,0,0.005,0.049,0.058,0.126,2020
+[S01],Refused Parent Bequest,Naive Bayes,Accuracy ,0.892,0.903,0.902,0.008,0.911,2020
+[S01],Refused Parent Bequest,Naive Bayes,Precision ,0,0.335,0.303,0.124,0.508,2020
+[S01],Refused Parent Bequest,Naive Bayes,Recall ,0,0.093,0.11,0.099,0.242,2020
+[S01],Refused Parent Bequest,Naive Bayes,F1 ,0,0.145,0.143,0.116,0.284,2020
+[S01],God Class,Logistic Regression,Accuracy ,0.22,0.949,0.811,0.293,0.972,2020
+[S01],God Class,Logistic Regression,Precision ,0.058,0.44,0.47,0.247,0.799,2020
+[S01],God Class,Logistic Regression,Recall ,0.138,0.768,0.678,0.326,0.978,2020
+[S01],God Class,Logistic Regression,F1 ,0.109,0.58,0.449,0.243,0.722,2020
+[S01],Long Method,Logistic Regression,Accuracy ,0.517,0.945,0.876,0.165,0.991,2020
+[S01],Long Method,Logistic Regression,Precision ,0,0.066,0.105,0.113,0.293,2020
+[S01],Long Method,Logistic Regression,Recall ,0,0.448,0.449,0.421,0.917,2020
+[S01],Long Method,Logistic Regression,F1 ,0,0.092,0.071,0.048,0.127,2020
+[S01],Feature Envy,Logistic Regression,Accuracy ,0.034,0.867,0.73,0.336,0.966,2020
+[S01],Feature Envy,Logistic Regression,Precision ,0,0.043,0.05,0.035,0.106,2020
+[S01],Feature Envy,Logistic Regression,Recall ,0,0.311,0.386,0.408,1,2020
+[S01],Feature Envy,Logistic Regression,F1 ,0,0.039,0.061,0.067,0.156,2020
+[S01],Refused Parent Bequest,Logistic Regression,Accuracy ,0.27,0.845,0.74,0.246,0.922,2020
+[S01],Refused Parent Bequest,Logistic Regression,Precision ,0.099,0.216,0.312,0.22,0.711,2020
+[S01],Refused Parent Bequest,Logistic Regression,Recall ,0.003,0.433,0.432,0.35,0.896,2020
+[S01],Refused Parent Bequest,Logistic Regression,F1 ,0.006,0.198,0.215,0.126,0.352,2020
+[S01],God Class,Decision Tree,Accuracy ,0.946,0.977,0.975,0.005,0.982,2020
+[S01],God Class,Decision Tree,Precision ,0.482,0.767,0.751,0.056,0.803,2020
+[S01],God Class,Decision Tree,Recall ,0.718,0.754,0.765,0.045,0.929,2020
+[S01],God Class,Decision Tree,F1 ,0.62,0.763,0.754,0.032,0.816,2020
+[S01],Long Method,Decision Tree,Accuracy ,0.893,0.987,0.979,0.023,0.991,2020
+[S01],Long Method,Decision Tree,Precision ,0.059,0.247,0.24,0.072,0.466,2020
+[S01],Long Method,Decision Tree,Recall ,0.035,0.253,0.287,0.147,0.801,2020
+[S01],Long Method,Decision Tree,F1 ,0.065,0.248,0.23,0.05,0.292,2020
+[S01],Feature Envy,Decision Tree,Accuracy ,0.721,0.951,0.932,0.058,0.966,2020
+[S01],Feature Envy,Decision Tree,Precision ,0.082,0.296,0.275,0.076,0.508,2020
+[S01],Feature Envy,Decision Tree,Recall ,0.001,0.309,0.324,0.151,0.81,2020
+[S01],Feature Envy,Decision Tree,F1 ,0.002,0.296,0.263,0.078,0.319,2020
+[S01],Refused Parent Bequest,Decision Tree,Accuracy ,0.791,0.919,0.912,0.027,0.936,2020
+[S01],Refused Parent Bequest,Decision Tree,Precision ,0.24,0.542,0.531,0.08,0.72,2020
+[S01],Refused Parent Bequest,Decision Tree,Recall ,0.225,0.541,0.546,0.078,0.792,2020
+[S01],Refused Parent Bequest,Decision Tree,F1 ,0.336,0.541,0.527,0.049,0.577,2020
+[S01],God Class,Random Forest,Accuracy ,0.98,0.985,0.985,0,0.986,2020
+[S01],God Class,Random Forest,Precision ,0.745,0.863,0.858,0.022,0.875,2020
+[S01],God Class,Random Forest,Recall ,0.773,0.837,0.836,0.028,0.927,2020
+[S01],God Class,Random Forest,F1 ,0.814,0.847,0.846,0.01,0.86,2020
+[S01],Long Method,Random Forest,Accuracy ,0.948,0.992,0.989,0.009,0.992,2020
+[S01],Long Method,Random Forest,Precision ,0.117,0.647,0.585,0.148,0.777,2020
+[S01],Long Method,Random Forest,Recall ,0.031,0.142,0.194,0.16,0.77,2020
+[S01],Long Method,Random Forest,F1 ,0.06,0.225,0.233,0.052,0.381,2020
+[S01],Feature Envy,Random Forest,Accuracy ,0.77,0.969,0.957,0.046,0.971,2020
+[S01],Feature Envy,Random Forest,Precision ,0.11,0.702,0.677,0.189,1,2020
+[S01],Feature Envy,Random Forest,Recall ,0.013,0.188,0.224,0.154,0.814,2020
+[S01],Feature Envy,Random Forest,F1 ,0.025,0.3,0.281,0.058,0.351,2020
+[S01],Refused Parent Bequest,Random Forest,Accuracy ,0.909,0.949,0.947,0.009,0.951,2020
+[S01],Refused Parent Bequest,Random Forest,Precision ,0.492,0.835,0.813,0.078,0.88,2020
+[S01],Refused Parent Bequest,Random Forest,Recall ,0.412,0.531,0.539,0.06,0.753,2020
+[S01],Refused Parent Bequest,Random Forest,F1 ,0.559,0.65,0.641,0.024,0.671,2020
+[S02],Divergent Change,Decision Tree,F1 ,,,,,,2019
+[S02],Feature Envy,Decision Tree,F1 ,,,,,,2019
+[S02],Large Class,Decision Tree,F1 ,,,,,,2019
+[S02],Long Method,Decision Tree,F1 ,,,,,,2019
+[S02],Parallel Inheritance,Decision Tree,F1 ,,,,,,2019
+[S02],Shotgun Surgery,Decision Tree,F1 ,,,,,,2019
+[S02],Divergent Change,Logistic Regression,F1 ,,,,,,2019
+[S02],Feature Envy,Logistic Regression,F1 ,,,,,,2019
+[S02],Large Class,Logistic Regression,F1 ,,,,,,2019
+[S02],Long Method,Logistic Regression,F1 ,,,,,,2019
+[S02],Parallel Inheritance,Logistic Regression,F1 ,,,,,,2019
+[S02],Shotgun Surgery,Logistic Regression,F1 ,,,,,,2019
+[S02],Divergent Change,Naive Bayes,F1 ,,,,,,2019
+[S02],Feature Envy,Naive Bayes,F1 ,,,,,,2019
+[S02],Large Class,Naive Bayes,F1 ,,,,,,2019
+[S02],Long Method,Naive Bayes,F1 ,,,,,,2019
+[S02],Parallel Inheritance,Naive Bayes,F1 ,,,,,,2019
+[S02],Shotgun Surgery,Naive Bayes,F1 ,,,,,,2019
+[S02],Divergent Change,KNN,F1 ,,,,,,2019
+[S02],Feature Envy,KNN,F1 ,,,,,,2019
+[S02],Large Class,KNN,F1 ,,,,,,2019
+[S02],Long Method,KNN,F1 ,,,,,,2019
+[S02],Parallel Inheritance,KNN,F1 ,,,,,,2019
+[S02],Shotgun Surgery,KNN,F1 ,,,,,,2019
+[S02],Divergent Change,Neural Network,F1 ,,,,,,2019
+[S02],Feature Envy,Neural Network,F1 ,,,,,,2019
+[S02],Large Class,Neural Network,F1 ,,,,,,2019
+[S02],Long Method,Neural Network,F1 ,,,,,,2019
+[S02],Parallel Inheritance,Neural Network,F1 ,,,,,,2019
+[S02],Shotgun Surgery,Neural Network,F1 ,,,,,,2019
+[S02],Divergent Change,Random Forest,F1 ,,,,,,2019
+[S02],Feature Envy,Random Forest,F1 ,,,,,,2019
+[S02],Large Class,Random Forest,F1 ,,,,,,2019
+[S02],Long Method,Random Forest,F1 ,,,,,,2019
+[S02],Parallel Inheritance,Random Forest,F1 ,,,,,,2019
+[S02],Shotgun Surgery,Random Forest,F1 ,,,,,,2019
+[S03],God Class,,,,,,,,2019
+[S03],Swiss Army Knife,,,,,,,,2019
+[S03],Long Method,,,,,,,,2019
+[S03],Complex Class,,,,,,,,2019
+[S04],God Class,Naive Bayes,Precision ,-,-,0.27,-,-,2019
+[S04],God Class,Naive Bayes,Recall ,-,-,1,-,-,2019
+[S04],God Class,Naive Bayes,F1 ,-,-,0.41,-,-,2019
+[S04],Long Method,Naive Bayes,Precision ,-,-,0.15,-,-,2019
+[S04],Long Method,Naive Bayes,Recall ,-,-,0.56,-,-,2019
+[S04],Long Method,Naive Bayes,F1 ,-,-,0.23,-,-,2019
+[S04],Complex Class,Naive Bayes,Precision ,-,-,0.23,-,-,2019
+[S04],Complex Class,Naive Bayes,Recall ,-,-,0.57,-,-,2019
+[S04],Complex Class,Naive Bayes,F1 ,-,-,0.33,-,-,2019
+[S05],God Class,Naive Bayes,F1 ,-,-,0.543,-,-,2017
+[S05],God Class,Random Forest,F1 ,-,-,0.442,-,-,2017
+[S05],God Class,Decision Tree,F1 ,-,-,0.526,-,-,2017
+[S05],God Class,SVM,F1 ,-,-,0.162,-,-,2017
+[S05],God Class,SMO,F1 ,-,-,0.474,-,-,2017
+[S05],Long Method,Naive Bayes,F1 ,-,-,0.752,-,-,2017
+[S05],Long Method,Random Forest,F1 ,-,-,0.562,-,-,2017
+[S05],Long Method,Decision Tree,F1 ,-,-,0.43,-,-,2017
+[S05],Long Method,SVM,F1 ,-,-,0.761,-,-,2017
+[S05],Long Method,SMO,F1 ,-,-,0.618,-,-,2017
+[S05],Data Class,Naive Bayes,F1 ,-,-,0.411,-,-,2017
+[S05],Data Class,Random Forest,F1 ,-,-,0.691,-,-,2017
+[S05],Data Class,Decision Tree,F1 ,-,-,0.574,-,-,2017
+[S05],Data Class,SVM,F1 ,-,-,0.693,-,-,2017
+[S05],Data Class,SMO,F1 ,-,-,0.444,-,-,2017
+[S05],Premitive Obsession,Naive Bayes,F1 ,-,-,0.44,-,-,2017
+[S05],Premitive Obsession,Random Forest,F1 ,-,-,0.52,-,-,2017
+[S05],Premitive Obsession,Decision Tree,F1 ,-,-,0.479,-,-,2017
+[S05],Premitive Obsession,SVM,F1 ,-,-,0.576,-,-,2017
+[S05],Premitive Obsession,SMO,F1 ,-,-,0.456,-,-,2017
+[S06],Feature Envy,Neural Network,Precision ,-,-,0.9924,-,-,2019
+[S06],Feature Envy,Neural Network,Recall ,-,-,0.7954,-,-,2019
+[S06],Feature Envy,Neural Network,F1 ,-,-,0.8831,-,-,2019
+[S06],Feature Envy,Decision Tree,Precision ,-,-,0.9715,-,-,2019
+[S06],Feature Envy,Decision Tree,Recall ,-,-,0.9697,-,-,2019
+[S06],Feature Envy,Decision Tree,F1 ,-,-,0.9705,-,-,2019
+[S07],God Class,Naive Bayes,Precision ,-,-,0.26,-,-,2019
+[S07],God Class,Naive Bayes,Recall ,-,-,0.93,-,-,2019
+[S07],God Class,Naive Bayes,F1 ,-,-,0.41,-,-,2019
+[S07],God Class,Naive Bayes,MCC,-,-,0.49,-,-,2019
+[S07],Complex Class,Naive Bayes,Precision ,-,-,0.26,-,-,2019
+[S07],Complex Class,Naive Bayes,Recall ,-,-,0.85,-,-,2019
+[S07],Complex Class,Naive Bayes,F1 ,-,-,0.37,-,-,2019
+[S07],Complex Class,Naive Bayes,MCC,-,-,0.4,-,-,2019
+[S07],Spaghetti Code,Naive Bayes,Precision ,-,-,0.16,-,-,2019
+[S07],Spaghetti Code,Naive Bayes,Recall ,-,-,0.72,-,-,2019
+[S07],Spaghetti Code,Naive Bayes,F1 ,-,-,0.22,-,-,2019
+[S07],Spaghetti Code,Naive Bayes,MCC,-,-,0.22,-,-,2019
+[S07],Long Method,Naive Bayes,Precision ,-,-,0.15,-,-,2019
+[S07],Long Method,Naive Bayes,Recall ,-,-,0.8,-,-,2019
+[S07],Long Method,Naive Bayes,F1 ,-,-,0.23,-,-,2019
+[S07],Long Method,Naive Bayes,MCC,-,-,0.28,-,-,2019
+[S08],God Class,Logistic Regression,F1 ,,,,,,2019
+[S08],Complex Class,Logistic Regression,F1 ,,,,,,2019
+[S08],Swiss Army Knife,Logistic Regression,F1 ,,,,,,2019
+[S08],Long Method,Logistic Regression,F1 ,,,,,,2019
+[S08],God Class,Linear Regression,F1 ,,,,,,2019
+[S08],Complex Class,Linear Regression,F1 ,,,,,,2019
+[S08],Swiss Army Knife,Linear Regression,F1 ,,,,,,2019
+[S08],Long Method,Linear Regression,F1 ,,,,,,2019
+[S08],God Class,Polynomial Regression,F1 ,,,,,,2019
+[S08],Complex Class,Polynomial Regression,F1 ,,,,,,2019
+[S08],Swiss Army Knife,Polynomial Regression,F1 ,,,,,,2019
+[S08],Long Method,Polynomial Regression,F1 ,,,,,,2019
+[S08],God Class,Decision Tree,F1 ,,,,,,2019
+[S08],Complex Class,Decision Tree,F1 ,,,,,,2019
+[S08],Swiss Army Knife,Decision Tree,F1 ,,,,,,2019
+[S08],Long Method,Decision Tree,F1 ,,,,,,2019
+[S08],God Class,Logistic Regression,AUC,,,,,,2019
+[S08],Complex Class,Logistic Regression,AUC,,,,,,2019
+[S08],Swiss Army Knife,Logistic Regression,AUC,,,,,,2019
+[S08],Long Method,Logistic Regression,AUC,,,,,,2019
+[S08],God Class,Linear Regression,AUC,,,,,,2019
+[S08],Complex Class,Linear Regression,AUC,,,,,,2019
+[S08],Swiss Army Knife,Linear Regression,AUC,,,,,,2019
+[S08],Long Method,Linear Regression,AUC,,,,,,2019
+[S08],God Class,Polynomial Regression,AUC,,,,,,2019
+[S08],Complex Class,Polynomial Regression,AUC,,,,,,2019
+[S08],Swiss Army Knife,Polynomial Regression,AUC,,,,,,2019
+[S08],Long Method,Polynomial Regression,AUC,,,,,,2019
+[S08],God Class,Decision Tree,AUC,,,,,,2019
+[S08],Complex Class,Decision Tree,AUC,,,,,,2019
+[S08],Swiss Army Knife,Decision Tree,AUC,,,,,,2019
+[S08],Long Method,Decision Tree,AUC,,,,,,2019
+[S09],Long Method,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Large Class,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Premitive Obsession,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Long Parameter List,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Data Clump,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Switch Statement,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Refused Parent Bequest,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Divergent Change,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Shotgun Surgery,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Parallel Inheritance,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Lazy Class,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Data Class,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Duplicate Code,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Dead Code,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Speculative Generality,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Feature Envy,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Inappropriate Intimacy,Multi Objective Search Based ,Precision ,,,,,,2019
+[S09],Middle Man,Multi Objective Search Based ,Precision ,,,,,,2019
+[S10],Class Change Pronenes,Random Forest,,,,,,,2019
+[S10],Class Change Pronenes,Naive Bayes,,,,,,,2019
+[S10],Class Change Pronenes,Bagging,,,,,,,2019
+[S10],Class Change Pronenes,Decision Tree,,,,,,,2019
+[S10],Class Change Pronenes,Boosting,,,,,,,2019
+[S10],Class Change Pronenes,Neural Network,,,,,,,2019
+[S11 ],Data Class,Decision Tree,Accuracy ,,,0.9833,,,2018
+[S11 ],Data Class,Decision Tree,Accuracy ,,,0.9714,,,2018
+[S11 ],Data Class,Naive Bayes,Accuracy ,,,0.8381,,,2018
+[S11 ],Data Class,Random Forest,Accuracy ,,,0.9857,,,2018
+[S11 ],Data Class,SMO,Accuracy ,,,0.8857,,,2018
+[S11 ],Data Class,SVM,Accuracy ,,,0.8214,,,2018
+[S11 ],Data Class,KNN,Accuracy ,,,0.9571,,,2018
+[S11 ],Data Class,Decision Table,Accuracy ,,,0.9786,,,2018
+[S11 ],Data Class,Neural Network,Accuracy ,,,0.9786,,,2018
+[S11 ],God Class,Decision Tree,Accuracy ,,,0.9738,,,2018
+[S11 ],God Class,Decision Tree,Accuracy ,,,0.9786,,,2018
+[S11 ],God Class,Naive Bayes,Accuracy ,,,0.9595,,,2018
+[S11 ],God Class,Random Forest,Accuracy ,,,0.9738,,,2018
+[S11 ],God Class,SMO,Accuracy ,,,0.969,,,2018
+[S11 ],God Class,SVM,Accuracy ,,,0.6667,,,2018
+[S11 ],God Class,KNN,Accuracy ,,,0.949,,,2018
+[S11 ],God Class,Decision Table,Accuracy ,,,0.9738,,,2018
+[S11 ],God Class,Neural Network,Accuracy ,,,0.9643,,,2018
+[S11 ],Feature Envy,Decision Tree,Accuracy ,,,0.9595,,,2018
+[S11 ],Feature Envy,Decision Tree,Accuracy ,,,0.9619,,,2018
+[S11 ],Feature Envy,Naive Bayes,Accuracy ,,,0.8976,,,2018
+[S11 ],Feature Envy,Random Forest,Accuracy ,,,0.969,,,2018
+[S11 ],Feature Envy,SMO,Accuracy ,,,0.8833,,,2018
+[S11 ],Feature Envy,SVM,Accuracy ,,,0.9095,,,2018
+[S11 ],Feature Envy,KNN,Accuracy ,,,0.9452,,,2018
+[S11 ],Feature Envy,Decision Table,Accuracy ,,,0.9524,,,2018
+[S11 ],Feature Envy,Neural Network,Accuracy ,,,0.9967,,,2018
+[S11 ],Long Method,Decision Tree,Accuracy ,,,0.9952,,,2018
+[S11 ],Long Method,Decision Tree,Accuracy ,,,0.9952,,,2018
+[S11 ],Long Method,Naive Bayes,Accuracy ,,,0.9643,,,2018
+[S11 ],Long Method,Random Forest,Accuracy ,,,0.9976,,,2018
+[S11 ],Long Method,SMO,Accuracy ,,,0.9738,,,2018
+[S11 ],Long Method,SVM,Accuracy ,,,0.8547,,,2018
+[S11 ],Long Method,KNN,Accuracy ,,,0.9786,,,2018
+[S11 ],Long Method,Decision Table,Accuracy ,,,0.9929,,,2018
+[S11 ],Long Method,Neural Network,Accuracy ,,,0.9343,,,2018
+[S12],God Class,SVM,Precision ,,,0.95,,,2017
+[S12],Feature Envy,SVM,Precision ,,,0.68,,,2017
+[S12],Data Class,SVM,Precision ,,,0.855,,,2017
+[S12],Long Method,SVM,Precision ,,,0.745,,,2017
+[S12],God Class,SVM,Recall ,,,0.9,,,2017
+[S12],Feature Envy,SVM,Recall ,,,0.62,,,2017
+[S12],Data Class,SVM,Recall ,,,0.77,,,2017
+[S12],Long Method,SVM,Recall ,,,0.75,,,2017
+[S13],Long Method,Decision Tree,Accuracy ,,,,,,2019
+[S13],Feature Envy,Decision Tree,Accuracy ,,,,,,2019
+[S13],God Class,Decision Tree,Accuracy ,,,,,,2019
+[S13],Data Class,Decision Tree,Accuracy ,,,,,,2019
+[S13],Long Method,Random Forest,Accuracy ,,,,,,2019
+[S13],Feature Envy,Random Forest,Accuracy ,,,,,,2019
+[S13],God Class,Random Forest,Accuracy ,,,,,,2019
+[S13],Data Class,Random Forest,Accuracy ,,,,,,2019
+[S13],Long Method,Naive Bayes,Accuracy ,,,,,,2019
+[S13],Feature Envy,Naive Bayes,Accuracy ,,,,,,2019
+[S13],God Class,Naive Bayes,Accuracy ,,,,,,2019
+[S13],Data Class,Naive Bayes,Accuracy ,,,,,,2019
+[S13],Long Method,SVM,Accuracy ,,,,,,2019
+[S13],Feature Envy,SVM,Accuracy ,,,,,,2019
+[S13],God Class,SVM,Accuracy ,,,,,,2019
+[S13],Data Class,SVM,Accuracy ,,,,,,2019
+[S13],Long Method,Neural Network,Accuracy ,,,,,,2019
+[S13],Feature Envy,Neural Network,Accuracy ,,,,,,2019
+[S13],God Class,Neural Network,Accuracy ,,,,,,2019
+[S13],Data Class,Neural Network,Accuracy ,,,,,,2019
+[S13],Long Method,Decision Tree,F1,,,,,,2019
+[S13],Feature Envy,Decision Tree,F1,,,,,,2019
+[S13],God Class,Decision Tree,F1,,,,,,2019
+[S13],Data Class,Decision Tree,F1,,,,,,2019
+[S13],Long Method,Random Forest,F1,,,,,,2019
+[S13],Feature Envy,Random Forest,F1,,,,,,2019
+[S13],God Class,Random Forest,F1,,,,,,2019
+[S13],Data Class,Random Forest,F1,,,,,,2019
+[S13],Long Method,Naive Bayes,F1,,,,,,2019
+[S13],Feature Envy,Naive Bayes,F1,,,,,,2019
+[S13],God Class,Naive Bayes,F1,,,,,,2019
+[S13],Data Class,Naive Bayes,F1,,,,,,2019
+[S13],Long Method,SVM,F1,,,,,,2019
+[S13],Feature Envy,SVM,F1,,,,,,2019
+[S13],God Class,SVM,F1,,,,,,2019
+[S13],Data Class,SVM,F1,,,,,,2019
+[S13],Long Method,Neural Network,F1,,,,,,2019
+[S13],Feature Envy,Neural Network,F1,,,,,,2019
+[S13],God Class,Neural Network,F1,,,,,,2019
+[S13],Data Class,Neural Network,F1,,,,,,2019
+[S13],Long Method,Decision Tree,AUC,,,,,,2019
+[S13],Feature Envy,Decision Tree,AUC,,,,,,2019
+[S13],God Class,Decision Tree,AUC,,,,,,2019
+[S13],Data Class,Decision Tree,AUC,,,,,,2019
+[S13],Long Method,Random Forest,AUC,,,,,,2019
+[S13],Feature Envy,Random Forest,AUC,,,,,,2019
+[S13],God Class,Random Forest,AUC,,,,,,2019
+[S13],Data Class,Random Forest,AUC,,,,,,2019
+[S13],Long Method,Naive Bayes,AUC,,,,,,2019
+[S13],Feature Envy,Naive Bayes,AUC,,,,,,2019
+[S13],God Class,Naive Bayes,AUC,,,,,,2019
+[S13],Data Class,Naive Bayes,AUC,,,,,,2019
+[S13],Long Method,SVM,AUC,,,,,,2019
+[S13],Feature Envy,SVM,AUC,,,,,,2019
+[S13],God Class,SVM,AUC,,,,,,2019
+[S13],Data Class,SVM,AUC,,,,,,2019
+[S13],Long Method,Neural Network,AUC,,,,,,2019
+[S13],Feature Envy,Neural Network,AUC,,,,,,2019
+[S13],God Class,Neural Network,AUC,,,,,,2019
+[S13],Data Class,Neural Network,AUC,,,,,,2019
+[S13],Long Method,Decision Tree,Hamming Score,,,,,,2019
+[S13],Feature Envy,Decision Tree,Hamming Score,,,,,,2019
+[S13],God Class,Decision Tree,Hamming Score,,,,,,2019
+[S13],Data Class,Decision Tree,Hamming Score,,,,,,2019
+[S13],Long Method,Random Forest,Hamming Score,,,,,,2019
+[S13],Feature Envy,Random Forest,Hamming Score,,,,,,2019
+[S13],God Class,Random Forest,Hamming Score,,,,,,2019
+[S13],Data Class,Random Forest,Hamming Score,,,,,,2019
+[S13],Long Method,Naive Bayes,Hamming Score,,,,,,2019
+[S13],Feature Envy,Naive Bayes,Hamming Score,,,,,,2019
+[S13],God Class,Naive Bayes,Hamming Score,,,,,,2019
+[S13],Data Class,Naive Bayes,Hamming Score,,,,,,2019
+[S13],Long Method,SVM,Hamming Score,,,,,,2019
+[S13],Feature Envy,SVM,Hamming Score,,,,,,2019
+[S13],God Class,SVM,Hamming Score,,,,,,2019
+[S13],Data Class,SVM,Hamming Score,,,,,,2019
+[S13],Long Method,Neural Network,Hamming Score,,,,,,2019
+[S13],Feature Envy,Neural Network,Hamming Score,,,,,,2019
+[S13],God Class,Neural Network,Hamming Score,,,,,,2019
+[S13],Data Class,Neural Network,Hamming Score,,,,,,2019
+[S14],God Class,Naive Bayes,Precision ,,,0.27,,,2019
+[S14],God Class,Naive Bayes,Recall ,,,0.85,,,2019
+[S14],God Class,Naive Bayes,F1 ,,,0.41,,,2019
+[S14],God Class,Naive Bayes,MCC,,,0.47,,,2019
+[S14],Spaghetti Code,Naive Bayes,Precision ,,,0.15,,,2019
+[S14],Spaghetti Code,Naive Bayes,Recall ,,,0.3,,,2019
+[S14],Spaghetti Code,Naive Bayes,F1 ,,,0.2,,,2019
+[S14],Spaghetti Code,Naive Bayes,MCC,,,0.2,,,2019
+[S14],Complex Class,Naive Bayes,Precision ,,,0.23,,,2019
+[S14],Complex Class,Naive Bayes,Recall ,,,0.57,,,2019
+[S14],Complex Class,Naive Bayes,F1 ,,,0.33,,,2019
+[S14],Complex Class,Naive Bayes,MCC,,,0.36,,,2019
+[S14],Long Method,Naive Bayes,Precision ,,,0.15,,,2019
+[S14],Long Method,Naive Bayes,Recall ,,,0.56,,,2019
+[S14],Long Method,Naive Bayes,F1 ,,,0.23,,,2019
+[S14],Long Method,Naive Bayes,MCC,,,0.3,,,2019
+[S15],Feature Envy,Random Forest,,,,,,,2019
+[S15],Large Class,Random Forest,,,,,,,2019
+[S15],Long Method,Random Forest,,,,,,,2019
+[S15],Long Parameter List,Random Forest,,,,,,,2019
+[S15],Premitive Obsession,Random Forest,,,,,,,2019
+[S15],Lazy Class,Random Forest,,,,,,,2019
+[S16],Data Class,Decision Tree,Accuracy ,,,0.82,,,2018
+[S16],Data Class,Decision Tree,Accuracy ,,,0.82,,,2018
+[S16],Data Class,Random Forest,Accuracy ,,,0.71,,,2018
+[S16],Data Class,Naive Bayes,Accuracy ,,,0.65,,,2018
+[S16],Data Class,SVM,Accuracy ,,,0.8,,,2018
+[S16],Data Class,Decision Tree,F1 ,,,0.58,,,2018
+[S16],Data Class,Decision Tree,F1 ,,,0.52,,,2018
+[S16],Data Class,Random Forest,F1 ,,,0.1,,,2018
+[S16],Data Class,Naive Bayes,F1 ,,,0.47,,,2018
+[S16],Data Class,SVM,F1 ,,,0.42,,,2018
+[S16],God Class,Decision Tree,Accuracy ,,,0.81,,,2018
+[S16],God Class,Decision Tree,Accuracy ,,,0.81,,,2018
+[S16],God Class,Random Forest,Accuracy ,,,0.69,,,2018
+[S16],God Class,Naive Bayes,Accuracy ,,,0.84,,,2018
+[S16],God Class,SVM,Accuracy ,,,0.83,,,2018
+[S16],God Class,Decision Tree,F1 ,,,0.45,,,2018
+[S16],God Class,Decision Tree,F1 ,,,0.45,,,2018
+[S16],God Class,Random Forest,F1 ,,,0.1,,,2018
+[S16],God Class,Naive Bayes,F1 ,,,0.55,,,2018
+[S16],God Class,SVM,F1 ,,,0.39,,,2018
+[S16],Feature Envy,Decision Tree,Accuracy ,,,0.8,,,2018
+[S16],Feature Envy,Decision Tree,Accuracy ,,,0.83,,,2018
+[S16],Feature Envy,Random Forest,Accuracy ,,,0.71,,,2018
+[S16],Feature Envy,Naive Bayes,Accuracy ,,,0.79,,,2018
+[S16],Feature Envy,SVM,Accuracy ,,,0.75,,,2018
+[S16],Feature Envy,Decision Tree,F1 ,,,0.49,,,2018
+[S16],Feature Envy,Decision Tree,F1 ,,,0.19,,,2018
+[S16],Feature Envy,Random Forest,F1 ,,,0.1,,,2018
+[S16],Feature Envy,Naive Bayes,F1 ,,,0.44,,,2018
+[S16],Feature Envy,SVM,F1 ,,,0.25,,,2018
+[S16],Long Method,Decision Tree,Accuracy ,,,0.82,,,2018
+[S16],Long Method,Decision Tree,Accuracy ,,,0.82,,,2018
+[S16],Long Method,Random Forest,Accuracy ,,,0.69,,,2018
+[S16],Long Method,Naive Bayes,Accuracy ,,,0.79,,,2018
+[S16],Long Method,SVM,Accuracy ,,,0.75,,,2018
+[S16],Long Method,Decision Tree,F1 ,,,0.001,,,2018
+[S16],Long Method,Decision Tree,F1 ,,,0.1,,,2018
+[S16],Long Method,Random Forest,F1 ,,,0.01,,,2018
+[S16],Long Method,Naive Bayes,F1 ,,,0.45,,,2018
+[S16],Long Method,SVM,F1 ,,,0.29,,,2018
+[S17],God Class,Decision Tree,Accuracy ,-,-,0.74,-,-,2017
+[S17],God Class,Random Forest,Accuracy ,-,-,0.73,-,-,2017
+[S17],Data Class,Decision Tree,Accuracy ,-,-,0.75,-,-,2017
+[S17],Data Class,Random Forest,Accuracy ,-,-,0.77,-,-,2017
+[S17],Long Method,Decision Tree,Accuracy ,-,-,0.91,-,-,2017
+[S17],Long Method,Random Forest,Accuracy ,-,-,0.91,-,-,2017
+[S17],Feature Envy,Decision Tree,Accuracy ,-,-,0.93,-,-,2017
+[S17],Feature Envy,Random Forest,Accuracy ,-,-,0.92,-,-,2017
+[S18],God Class,Naive Bayes,MCC,-,-,0.5,-,-,2020
+[S18],Complex Class,Naive Bayes,MCC,-,-,0.53,-,-,2020
+[S18],Class Data Should be Private,Naive Bayes,MCC,-,-,0.29,-,-,2020
+[S18],Spaghetti Code,Naive Bayes,MCC,-,-,0.24,-,-,2020
+[S18],Long Method,Naive Bayes,MCC,-,-,0.19,-,-,2020
+[S18],Feature Envy,Naive Bayes,MCC,-,-,0.09,-,-,2020
+[S18],Inappropriate Intimacy,Naive Bayes,MCC,-,-,0.001,-,-,2020
+[S18],Refused Parent Bequest,Naive Bayes,MCC,-,-,0.001,-,-,2020
+[S18],Middle Man,Naive Bayes,MCC,-,-,0.001,-,-,2020
+[S18],Speculative Generality,Naive Bayes,MCC,-,-,0.001,-,-,2020
+[S18],Long Parameter List,Naive Bayes,MCC,-,-,0.6,-,-,2020
+[S19],God Class,Ensemble,Precision ,-,-,0.45,-,-,2020
+[S19],God Class,Ensemble,Recall ,-,-,0.51,-,-,2020
+[S19],God Class,Ensemble,MCC,-,-,0.46,-,-,2020
+[S19],Feature Envy,Ensemble,Precision ,-,-,0.4,-,-,2020
+[S19],Feature Envy,Ensemble,Recall ,-,-,0.8,-,-,2020
+[S19],Feature Envy,Ensemble,MCC,-,-,0.56,-,-,2020
+[S20],Data Class,Decision Tree,Accuracy ,-,-,0.98,,-,2015
+[S20],Data Class,Decision Tree,Accuracy ,-,-,0.98,,-,2015
+[S20],Data Class,Random Forest,Accuracy ,-,-,0.98,,-,2015
+[S20],Data Class,Naive Bayes,Accuracy ,-,-,0.97,,-,2015
+[S20],Data Class,SMO,Accuracy ,-,-,0.96,,-,2015
+[S20],Data Class,SVM,Accuracy ,-,-,0.95,,-,2015
+[S20],Data Class,Decision Tree,F1 ,-,-,0.99,,-,2015
+[S20],Data Class,Decision Tree,F1 ,-,-,0.99,,-,2015
+[S20],Data Class,Random Forest,F1 ,-,-,0.98,,-,2015
+[S20],Data Class,Naive Bayes,F1 ,-,-,0.98,,-,2015
+[S20],Data Class,SMO,F1 ,-,-,0.97,,-,2015
+[S20],Data Class,SVM,F1 ,-,-,0.96,,-,2015
+[S20],Data Class,Decision Tree,AUC,-,-,0.99,,-,2015
+[S20],Data Class,Decision Tree,AUC,-,-,0.99,,-,2015
+[S20],Data Class,Random Forest,AUC,-,-,0.99,,-,2015
+[S20],Data Class,Naive Bayes,AUC,-,-,0.99,,-,2015
+[S20],Data Class,SMO,AUC,-,-,0.97,,-,2015
+[S20],Data Class,SVM,AUC,-,-,0.97,,-,2015
+[S20],God Class,Decision Tree,Accuracy ,-,-,0.97,,-,2015
+[S20],God Class,Decision Tree,Accuracy ,-,-,0.96,,-,2015
+[S20],God Class,Random Forest,Accuracy ,-,-,0.96,,-,2015
+[S20],God Class,Naive Bayes,Accuracy ,-,-,0.97,,-,2015
+[S20],God Class,SMO,Accuracy ,-,-,0.94,,-,2015
+[S20],God Class,SVM,Accuracy ,-,-,0.94,,-,2015
+[S20],God Class,Decision Tree,F1 ,-,-,0.97,,-,2015
+[S20],God Class,Decision Tree,F1 ,-,-,0.97,,-,2015
+[S20],God Class,Random Forest,F1 ,-,-,0.97,,-,2015
+[S20],God Class,Naive Bayes,F1 ,-,-,0.97,,-,2015
+[S20],God Class,SMO,F1 ,-,-,0.95,,-,2015
+[S20],God Class,SVM,F1 ,-,-,0.95,,-,2015
+[S20],God Class,Decision Tree,AUC,-,-,0.99,,-,2015
+[S20],God Class,Decision Tree,AUC,-,-,0.99,,-,2015
+[S20],God Class,Random Forest,AUC,-,-,0.98,,-,2015
+[S20],God Class,Naive Bayes,AUC,-,-,0.98,,-,2015
+[S20],God Class,SMO,AUC,-,-,0.97,,-,2015
+[S20],God Class,SVM,AUC,-,-,0.97,,-,2015
+[S20],Feature Envy,Decision Tree,Accuracy ,-,-,0.96,,-,2015
+[S20],Feature Envy,Decision Tree,Accuracy ,-,-,0.96,,-,2015
+[S20],Feature Envy,Random Forest,Accuracy ,-,-,0.96,,-,2015
+[S20],Feature Envy,Naive Bayes,Accuracy ,-,-,0.91,,-,2015
+[S20],Feature Envy,SMO,Accuracy ,-,-,0.93,,-,2015
+[S20],Feature Envy,SVM,Accuracy ,-,-,0.92,,-,2015
+[S20],Feature Envy,Decision Tree,F1 ,-,-,0.97,,-,2015
+[S20],Feature Envy,Decision Tree,F1 ,-,-,0.97,,-,2015
+[S20],Feature Envy,Random Forest,F1 ,-,-,0.97,,-,2015
+[S20],Feature Envy,Naive Bayes,F1 ,-,-,0.93,,-,2015
+[S20],Feature Envy,SMO,F1 ,-,-,0.94,,-,2015
+[S20],Feature Envy,SVM,F1 ,-,-,0.93,,-,2015
+[S20],Feature Envy,Decision Tree,AUC,-,-,0.99,,-,2015
+[S20],Feature Envy,Decision Tree,AUC,-,-,0.98,,-,2015
+[S20],Feature Envy,Random Forest,AUC,-,-,0.98,,-,2015
+[S20],Feature Envy,Naive Bayes,AUC,-,-,0.95,,-,2015
+[S20],Feature Envy,SMO,AUC,-,-,0.93,,-,2015
+[S20],Feature Envy,SVM,AUC,-,-,0.96,,-,2015
+[S20],Long Method,Decision Tree,Accuracy ,-,-,0.99,,-,2015
+[S20],Long Method,Decision Tree,Accuracy ,-,-,0.99,,-,2015
+[S20],Long Method,Random Forest,Accuracy ,-,-,0.99,,-,2015
+[S20],Long Method,Naive Bayes,Accuracy ,-,-,0.97,,-,2015
+[S20],Long Method,SMO,Accuracy ,-,-,0.97,,-,2015
+[S20],Long Method,SVM,Accuracy ,-,-,0.96,,-,2015
+[S20],Long Method,Decision Tree,F1 ,-,-,0.99,,-,2015
+[S20],Long Method,Decision Tree,F1 ,-,-,0.99,,-,2015
+[S20],Long Method,Random Forest,F1 ,-,-,0.99,,-,2015
+[S20],Long Method,Naive Bayes,F1 ,-,-,0.98,,-,2015
+[S20],Long Method,SMO,F1 ,-,-,0.97,,-,2015
+[S20],Long Method,SVM,F1 ,-,-,0.93,,-,2015
+[S20],Long Method,Decision Tree,AUC,-,-,0.99,,-,2015
+[S20],Long Method,Decision Tree,AUC,-,-,0.99,,-,2015
+[S20],Long Method,Random Forest,AUC,-,-,0.99,,-,2015
+[S20],Long Method,Naive Bayes,AUC,-,-,0.99,,-,2015
+[S20],Long Method,SMO,AUC,-,-,0.99,,-,2015
+[S20],Long Method,SVM,AUC,-,-,0.99,,-,2015
+[S21],Long Parameter List,Ensemble,Accuracy ,,,,,,2016
+[S21],Long Method,Ensemble,Accuracy ,,,,,,2016
+[S21],God Class,Ensemble,Accuracy ,,,,,,2016
+[S21],Feature Envy,Ensemble,Accuracy ,,,,,,2016
+[S22],Data Class,Neural Network,Accuracy ,,,0.97,,,2020
+[S22],Data Class,Decision Tree,Accuracy ,,,0.97,,,2020
+[S22],Data Class,GBT,Accuracy ,,,0.98,,,2020
+[S22],Data Class,SVM,Accuracy ,,,0.96,,,2020
+[S22],Data Class,Random Forest,Accuracy ,,,0.99,,,2020
+[S22],Data Class,Neural Network,Accuracy ,,,0.95,,,2020
+[S22],God Class,Neural Network,Accuracy ,,,0.98,,,2020
+[S22],God Class,Decision Tree,Accuracy ,,,0.97,,,2020
+[S22],God Class,GBT,Accuracy ,,,0.98,,,2020
+[S22],God Class,SVM,Accuracy ,,,0.97,,,2020
+[S22],God Class,Random Forest,Accuracy ,,,0.98,,,2020
+[S22],God Class,Neural Network,Accuracy ,,,0.97,,,2020
+[S22],Long Method,Neural Network,Accuracy ,,,0.93,,,2020
+[S22],Long Method,Decision Tree,Accuracy ,,,0.95,,,2020
+[S22],Long Method,GBT,Accuracy ,,,0.95,,,2020
+[S22],Long Method,SVM,Accuracy ,,,0.9,,,2020
+[S22],Long Method,Random Forest,Accuracy ,,,0.95,,,2020
+[S22],Long Method,Neural Network,Accuracy ,,,0.92,,,2020
+[S22],Feature Envy,Neural Network,Accuracy ,,,0.94,,,2020
+[S22],Feature Envy,Decision Tree,Accuracy ,,,0.97,,,2020
+[S22],Feature Envy,GBT,Accuracy ,,,0.97,,,2020
+[S22],Feature Envy,SVM,Accuracy ,,,0.96,,,2020
+[S22],Feature Envy,Random Forest,Accuracy ,,,0.97,,,2020
+[S22],Feature Envy,Neural Network,Accuracy ,,,0.92,,,2020
+[S22],Data Class,Neural Network,F1 ,,,0.97,,,2020
+[S22],Data Class,Decision Tree,F1 ,,,0.98,,,2020
+[S22],Data Class,GBT,F1 ,,,0.99,,,2020
+[S22],Data Class,SVM,F1 ,,,0.96,,,2020
+[S22],Data Class,Random Forest,F1 ,,,0.99,,,2020
+[S22],Data Class,Neural Network,F1 ,,,0.96,,,2020
+[S22],God Class,Neural Network,F1 ,,,0.98,,,2020
+[S22],God Class,Decision Tree,F1 ,,,0.98,,,2020
+[S22],God Class,GBT,F1 ,,,0.98,,,2020
+[S22],God Class,SVM,F1 ,,,0.98,,,2020
+[S22],God Class,Random Forest,F1 ,,,0.98,,,2020
+[S22],God Class,Neural Network,F1 ,,,0.97,,,2020
+[S22],Long Method,Neural Network,F1 ,,,0.94,,,2020
+[S22],Long Method,Decision Tree,F1 ,,,0.96,,,2020
+[S22],Long Method,GBT,F1 ,,,0.96,,,2020
+[S22],Long Method,SVM,F1 ,,,0.92,,,2020
+[S22],Long Method,Random Forest,F1 ,,,0.96,,,2020
+[S22],Long Method,Neural Network,F1 ,,,0.93,,,2020
+[S22],Feature Envy,Neural Network,F1 ,,,0.95,,,2020
+[S22],Feature Envy,Decision Tree,F1 ,,,0.98,,,2020
+[S22],Feature Envy,GBT,F1 ,,,0.98,,,2020
+[S22],Feature Envy,SVM,F1 ,,,0.97,,,2020
+[S22],Feature Envy,Random Forest,F1 ,,,0.98,,,2020
+[S22],Feature Envy,Neural Network,F1 ,,,0.94,,,2020
+[S23],God Class,Decision Tree,Accuracy ,,,0.53,,,2017
+[S23],God Class,Decision Tree,Accuracy ,,,0.61,,,2017
+[S23],God Class,Random Forest,Accuracy ,,,0.63,,,2017
+[S23],God Class,SMO,Accuracy ,,,0.43,,,2017
+[S23],God Class,Naive Bayes,Accuracy ,,,0.6,,,2017
+[S23],God Class,SVM,Accuracy ,,,0.6,,,2017
+[S23],Data Class,Decision Tree,Accuracy ,,,0.57,,,2017
+[S23],Data Class,Decision Tree,Accuracy ,,,0.57,,,2017
+[S23],Data Class,Random Forest,Accuracy ,,,0.63,,,2017
+[S23],Data Class,SMO,Accuracy ,,,0.53,,,2017
+[S23],Data Class,Naive Bayes,Accuracy ,,,0.49,,,2017
+[S23],Data Class,SVM,Accuracy ,,,0.58,,,2017
+[S23],Long Method,Decision Tree,Accuracy ,,,0.51,,,2017
+[S23],Long Method,Decision Tree,Accuracy ,,,0.52,,,2017
+[S23],Long Method,Random Forest,Accuracy ,,,0.52,,,2017
+[S23],Long Method,SMO,Accuracy ,,,0.6,,,2017
+[S23],Long Method,Naive Bayes,Accuracy ,,,0.57,,,2017
+[S23],Long Method,SVM,Accuracy ,,,0.6,,,2017
+[S23],Feature Envy,Decision Tree,Accuracy ,,,0.55,,,2017
+[S23],Feature Envy,Decision Tree,Accuracy ,,,0.51,,,2017
+[S23],Feature Envy,Random Forest,Accuracy ,,,0.54,,,2017
+[S23],Feature Envy,SMO,Accuracy ,,,0.57,,,2017
+[S23],Feature Envy,Naive Bayes,Accuracy ,,,0.55,,,2017
+[S23],Feature Envy,SVM,Accuracy ,,,0.53,,,2017
+[S24],Lazy Class,Decision Tree,Accuracy ,,,0.95,,,2020
+[S24],God Class,Decision Tree,Accuracy ,,,0.87,,,2020
+[S24],Speculative Generality,Decision Tree,Accuracy ,,,0.91,,,2020
+[S24],Class Data Should be Private,Decision Tree,Accuracy ,,,0.8,,,2020
+[S24],Spaghetti Code,Decision Tree,Accuracy ,,,0.76,,,2020
+[S24],Complex Class,Decision Tree,Accuracy ,,,0.7,,,2020
+[S24],Lazy Class,Random Forest,Accuracy ,,,0.97,,,2020
+[S24],God Class,Random Forest,Accuracy ,,,0.86,,,2020
+[S24],Speculative Generality,Random Forest,Accuracy ,,,0.84,,,2020
+[S24],Class Data Should be Private,Random Forest,Accuracy ,,,0.8,,,2020
+[S24],Spaghetti Code,Random Forest,Accuracy ,,,0.74,,,2020
+[S24],Complex Class,Random Forest,Accuracy ,,,0.71,,,2020
+[S24],Lazy Class,Decision Tree,Accuracy ,,,0.95,,,2020
+[S24],God Class,Decision Tree,Accuracy ,,,0.84,,,2020
+[S24],Speculative Generality,Decision Tree,Accuracy ,,,0.89,,,2020
+[S24],Class Data Should be Private,Decision Tree,Accuracy ,,,0.81,,,2020
+[S24],Spaghetti Code,Decision Tree,Accuracy ,,,0.67,,,2020
+[S24],Complex Class,Decision Tree,Accuracy ,,,0.64,,,2020
+[S24],Lazy Class,One Rule,Accuracy ,,,0.95,,,2020
+[S24],God Class,One Rule,Accuracy ,,,0.87,,,2020
+[S24],Speculative Generality,One Rule,Accuracy ,,,0.91,,,2020
+[S24],Class Data Should be Private,One Rule,Accuracy ,,,0.71,,,2020
+[S24],Spaghetti Code,One Rule,Accuracy ,,,0.7,,,2020
+[S24],Complex Class,One Rule,Accuracy ,,,0.67,,,2020
+[S24],Lazy Class,SVM,Accuracy ,,,0.91,,,2020
+[S24],God Class,SVM,Accuracy ,,,0.86,,,2020
+[S24],Speculative Generality,SVM,Accuracy ,,,0.82,,,2020
+[S24],Class Data Should be Private,SVM,Accuracy ,,,0.75,,,2020
+[S24],Spaghetti Code,SVM,Accuracy ,,,0.75,,,2020
+[S24],Complex Class,SVM,Accuracy ,,,0.69,,,2020
+[S24],Lazy Class,SMO,Accuracy ,,,0.91,,,2020
+[S24],God Class,SMO,Accuracy ,,,0.86,,,2020
+[S24],Speculative Generality,SMO,Accuracy ,,,0.74,,,2020
+[S24],Class Data Should be Private,SMO,Accuracy ,,,0.71,,,2020
+[S24],Spaghetti Code,SMO,Accuracy ,,,0.76,,,2020
+[S24],Complex Class,SMO,Accuracy ,,,0.64,,,2020
+[S24],Lazy Class,Naive Bayes,Accuracy ,,,0.97,,,2020
+[S24],God Class,Naive Bayes,Accuracy ,,,0.8,,,2020
+[S24],Speculative Generality,Naive Bayes,Accuracy ,,,0.76,,,2020
+[S24],Class Data Should be Private,Naive Bayes,Accuracy ,,,0.66,,,2020
+[S24],Spaghetti Code,Naive Bayes,Accuracy ,,,0.72,,,2020
+[S24],Complex Class,Naive Bayes,Accuracy ,,,0.66,,,2020
+[S25],Data Class,Adaboost ,Accuracy ,,,0.77,,,2021
+[S25],Data Class,Decision Tree,Accuracy ,,,0.81,,,2021
+[S25],Data Class,Gradient Boosting,Accuracy ,,,0.77,,,2021
+[S25],Data Class,Naive Bayes,Accuracy ,,,0.65,,,2021
+[S25],Data Class,KNN,Accuracy ,,,0.77,,,2021
+[S25],Data Class,Logistic Regression,Accuracy ,,,0.82,,,2021
+[S25],Data Class,Random Forest,Accuracy ,,,0.76,,,2021
+[S25],Data Class,SVM,Accuracy ,,,0.83,,,2021
+[S25],Feature Envy,Adaboost ,Accuracy ,,,0.72,,,2021
+[S25],Feature Envy,Decision Tree,Accuracy ,,,0.76,,,2021
+[S25],Feature Envy,Gradient Boosting,Accuracy ,,,0.71,,,2021
+[S25],Feature Envy,Naive Bayes,Accuracy ,,,0.79,,,2021
+[S25],Feature Envy,KNN,Accuracy ,,,0.74,,,2021
+[S25],Feature Envy,Logistic Regression,Accuracy ,,,0.76,,,2021
+[S25],Data Class,Random Forest,Accuracy ,,,0.72,,,2021
+[S25],Feature Envy,SVM,Accuracy ,,,0.79,,,2021
+[S25],God Class,Adaboost ,Accuracy ,,,0.75,,,2021
+[S25],God Class,Decision Tree,Accuracy ,,,0.81,,,2021
+[S25],God Class,Gradient Boosting,Accuracy ,,,0.75,,,2021
+[S25],God Class,Naive Bayes,Accuracy ,,,0.81,,,2021
+[S25],God Class,KNN,Accuracy ,,,0.77,,,2021
+[S25],God Class,Logistic Regression,Accuracy ,,,0.79,,,2021
+[S25],God Class,Random Forest,Accuracy ,,,0.75,,,2021
+[S25],God Class,SVM,Accuracy ,,,0.85,,,2021
+[S25],Long Method,Adaboost ,Accuracy ,,,0.7,,,2021
+[S25],Long Method,Decision Tree,Accuracy ,,,0.79,,,2021
+[S25],Long Method,Gradient Boosting,Accuracy ,,,0.7,,,2021
+[S25],Long Method,Naive Bayes,Accuracy ,,,0.79,,,2021
+[S25],Long Method,KNN,Accuracy ,,,0.73,,,2021
+[S25],Long Method,Logistic Regression,Accuracy ,,,0.79,,,2021
+[S25],Long Method,Random Forest,Accuracy ,,,0.7,,,2021
+[S25],Long Method,SVM,Accuracy ,,,0.81,,,2021
+[S25],Data Class,Adaboost ,F1 ,,,0.095,,,2021
+[S25],Data Class,Decision Tree,F1 ,,,0.36,,,2021
+[S25],Data Class,Gradient Boosting,F1 ,,,0.13,,,2021
+[S25],Data Class,Naive Bayes,F1 ,,,0.47,,,2021
+[S25],Data Class,KNN,F1 ,,,0.05,,,2021
+[S25],Data Class,Logistic Regression,F1 ,,,0.29,,,2021
+[S25],Data Class,Random Forest,F1 ,,,0.04,,,2021
+[S25],Data Class,SVM,F1 ,,,0,,,2021
+[S25],Feature Envy,Adaboost ,F1 ,,,0.22,,,2021
+[S25],Feature Envy,Decision Tree,F1 ,,,0.04,,,2021
+[S25],Feature Envy,Gradient Boosting,F1 ,,,0.2,,,2021
+[S25],Feature Envy,Naive Bayes,F1 ,,,0.4,,,2021
+[S25],Feature Envy,KNN,F1 ,,,0.04,,,2021
+[S25],Feature Envy,Logistic Regression,F1 ,,,0.2,,,2021
+[S25],Feature Envy,Random Forest,F1 ,,,0.23,,,2021
+[S25],Feature Envy,SVM,F1 ,,,0,,,2021
+[S25],God Class,Adaboost ,F1 ,,,0.12,,,2021
+[S25],God Class,Decision Tree,F1 ,,,0.52,,,2021
+[S25],God Class,Gradient Boosting,F1 ,,,0.16,,,2021
+[S25],God Class,Naive Bayes,F1 ,,,0.41,,,2021
+[S25],God Class,KNN,F1 ,,,0.13,,,2021
+[S25],God Class,Logistic Regression,F1 ,,,0.4,,,2021
+[S25],God Class,Random Forest,F1 ,,,0.12,,,2021
+[S25],God Class,SVM,F1 ,,,0,,,2021
+[S25],Long Method,Adaboost ,F1 ,,,0.1,,,2021
+[S25],Long Method,Decision Tree,F1 ,,,0,,,2021
+[S25],Long Method,Gradient Boosting,F1 ,,,0.07,,,2021
+[S25],Long Method,Naive Bayes,F1 ,,,0.38,,,2021
+[S25],Long Method,KNN,F1 ,,,0.08,,,2021
+[S25],Long Method,Logistic Regression,F1 ,,,0.18,,,2021
+[S25],Long Method,Random Forest,F1 ,,,0.03,,,2021
+[S25],Long Method,SVM,F1 ,,,0,,,2021
+[S26],Brain Class,Neural Network,Precision ,,,0.98,,,2021
+[S26],Brain Class,Neural Network,Recall ,,,0.98,,,2021
+[S26],Brain Class,Neural Network,F1 ,,,0.98,,,2021
+[S26],Brain Method,Neural Network,Precision ,,,0.98,,,2021
+[S26],Brain Method,Neural Network,Recall ,,,0.98,,,2021
+[S26],Brain Method,Neural Network,F1 ,,,0.98,,,2021

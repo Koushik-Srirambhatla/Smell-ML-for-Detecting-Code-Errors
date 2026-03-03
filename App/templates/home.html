@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Smell ML{% endblock %}
+
+{% block content %}
+{% if user %}
+<section class="grid gap-6 lg:grid-cols-3">
+  <article class="glass rounded-3xl p-6 shadow-soft lg:col-span-2">
+    <p class="text-xs uppercase tracking-widest text-slate-400">Workspace</p>
+    <h1 class="mt-2 text-3xl font-extrabold text-white">Welcome, {{ user['username'] }}</h1>
+    <p class="mt-2 text-sm text-slate-300">Use Predict to analyze code smells, then track trend behavior in History and Analytics.</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href="{{ url_for('predict') }}" class="btn-primary rounded-xl px-5 py-3 text-sm">Run Detection</a>
+      <a href="{{ url_for('analytics') }}" class="rounded-xl border border-slate-500 px-5 py-3 text-sm font-semibold text-slate-200 hover:border-neon hover:text-neon">View Analytics</a>
+    </div>
+  </article>
+  <article class="glass rounded-3xl p-6 shadow-soft">
+    <p class="text-xs uppercase tracking-widest text-slate-400">Account</p>
+    <ul class="mt-4 space-y-3 text-sm text-slate-200">
+      <li class="rounded-xl bg-slate-900/70 p-3"><span class="font-semibold text-slate-100">Username:</span> {{ user['username'] }}</li>
+      <li class="rounded-xl bg-slate-900/70 p-3"><span class="font-semibold text-slate-100">Email:</span> {{ user['email'] }}</li>
+      <li class="rounded-xl bg-slate-900/70 p-3"><span class="font-semibold text-slate-100">Phone:</span> {{ user['phone_number'] }}</li>
+    </ul>
+  </article>
+</section>
+
+<section class="mt-6 grid gap-4 md:grid-cols-3">
+  <div class="glass rounded-2xl p-5">
+    <h3 class="text-lg font-bold text-white">Simple Mode</h3>
+    <p class="mt-2 text-sm text-slate-300">Paste source code directly and get a guided, non-technical result view.</p>
+  </div>
+  <div class="glass rounded-2xl p-5">
+    <h3 class="text-lg font-bold text-white">Advanced Mode</h3>
+    <p class="mt-2 text-sm text-slate-300">Provide model feature values directly for expert-level testing and validation.</p>
+  </div>
+  <div class="glass rounded-2xl p-5">
+    <h3 class="text-lg font-bold text-white">Insight Tracking</h3>
+    <p class="mt-2 text-sm text-slate-300">History + analytics help compare smell patterns over your prediction sessions.</p>
+  </div>
+</section>
+{% else %}
+<section class="glass rounded-3xl p-8 text-center shadow-soft">
+  <h1 class="text-3xl font-extrabold text-white">Smell ML</h1>
+  <p class="mt-3 text-slate-300">Login or register to access prediction and analytics.</p>
+  <div class="mt-5 flex justify-center gap-3">
+    <a href="{{ url_for('login') }}" class="btn-primary rounded-xl px-5 py-3 text-sm">Login</a>
+    <a href="{{ url_for('register') }}" class="rounded-xl border border-slate-500 px-5 py-3 text-sm font-semibold text-slate-200 hover:border-neon hover:text-neon">Register</a>
+  </div>
+</section>
+{% endif %}
+{% endblock %}
